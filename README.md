@@ -15,7 +15,7 @@ npm run dev
 
 ## How releases are displayed
 
-The site fetches `NEPT-CLOUD/nept-desktop-releases` through the unauthenticated public GitHub REST API in the visitor’s browser. The newest non-prerelease is featured first; all published releases, including prereleases, remain in the archive. Download buttons are generated from each release’s assets and grouped by macOS, Windows, Linux, or other files.
+The site fetches `NEPT-CLOUD/nept-desktop-releases` through the unauthenticated public GitHub REST API in the visitor’s browser. The newest non-prerelease is featured first; all published releases, including prereleases, remain in the archive. Download buttons are generated from each release’s assets and grouped by macOS, Windows, Linux, or other files. When the browser supplies an OS and CPU architecture, the latest release also presents the most suitable installer; uncertain architectures remain manual choices rather than guesses.
 
 If the API is unavailable or rate-limited, visitors get a direct link to the [GitHub release archive](https://github.com/NEPT-CLOUD/nept-desktop-releases/releases).
 

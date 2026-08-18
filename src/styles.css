@@ -27,6 +27,13 @@ h1 em { color: #52e783; font-family: inherit; font-style: normal; text-shadow: 0
 .release-meta { margin: 8px 0 0; color: #8c9790; font: 400 .75rem/1.4 'DM Mono', monospace; }
 .source-link { white-space: nowrap; }
 .notes { max-width: 750px; margin: 24px 0 0; color: #b9c1bc; line-height: 1.6; }
+.recommended-download { display: flex; max-width: 390px; align-items: center; justify-content: space-between; gap: 20px; margin-top: 24px; padding: 13px 15px; border: 1px solid #63ed91; border-radius: 10px; color: #031108; background: linear-gradient(135deg, #78ffa2, #3fc970); box-shadow: 0 0 25px rgba(75, 245, 129, .2); font-size: .86rem; text-decoration: none; }
+.recommended-download:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.recommended-download small, .recommended-download strong { display: block; }
+.recommended-download small { margin-bottom: 3px; color: #145526; font: 500 .62rem/1.2 'DM Mono', monospace; letter-spacing: .04em; }
+.recommended-download strong { font-size: .86rem; }
+.recommended-download > span:last-child { font-size: 1.1rem; }
+.device-status { margin: 21px 0 0; color: #8feeb0; font-size: .78rem; }
 .downloads { display: grid; gap: 20px; margin-top: 28px; }
 .platform-group h3 { margin: 0 0 9px; color: #7ee9a0; font: 500 .68rem/1 'DM Mono', monospace; letter-spacing: .13em; text-transform: uppercase; }
 .asset-list { display: flex; flex-wrap: wrap; gap: 9px; }

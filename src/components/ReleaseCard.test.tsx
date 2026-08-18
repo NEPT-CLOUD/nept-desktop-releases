@@ -4,7 +4,7 @@ import { ReleaseCard } from './ReleaseCard'
 
 describe('ReleaseCard', () => {
   it('renders grouped platform-specific download links', () => {
-    render(<ReleaseCard featured release={{
+    render(<ReleaseCard featured device={{ platform: 'macOS', architecture: 'arm64' }} release={{
       id: 1, tag_name: 'v0.7.5', name: 'Nept Desktop 0.7.5', body: null,
       html_url: 'https://github.com/example/release', published_at: '2026-08-18T00:00:00Z', prerelease: false, draft: false,
       assets: [
@@ -16,6 +16,7 @@ describe('ReleaseCard', () => {
     }} />)
     expect(screen.getByText('Latest stable release')).toBeInTheDocument()
     expect(screen.getByRole('link', { name: /dmgapple silicon/i })).toHaveAttribute('href', 'https://example.com/mac')
+    expect(screen.getByRole('link', { name: /recommended for macos.*download dmg/i })).toHaveAttribute('href', 'https://example.com/mac')
     expect(screen.getByRole('link', { name: /setup exe/i })).toHaveAttribute('href', 'https://example.com/windows')
     expect(screen.queryByRole('link', { name: /latest\.yml|blockmap/i })).not.toBeInTheDocument()
   })
